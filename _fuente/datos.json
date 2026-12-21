@@ -1,0 +1,596 @@
+{
+ "shows": [
+  {
+   "dia": "13",
+   "mes": "FEB",
+   "titulo": "Poly Díaz Tour 2027",
+   "tipo": "Stand Up",
+   "lugar": "Ateneo Ciudad del Saber · 8:00 pm",
+   "ciudad": "Ciudad de Panamá, Panamá",
+   "pais": "Panamá",
+   "artista": "Poly Díaz",
+   "tickets": "https://www.goliiive.com/poly-diaz-tour-2026-panama",
+   "img": "img/shows/poly-diaz-panama.jpg",
+   "destacado": true
+  },
+  {
+   "dia": "19",
+   "mes": "FEB",
+   "titulo": "SANLUIS EN VIVO · BUENOS AIRES",
+   "tipo": "Música",
+   "lugar": "Teatro Opera",
+   "ciudad": "Buenos Aires, Argentina",
+   "pais": "Argentina",
+   "artista": "San Luis",
+   "tickets": "https://www.ticketek.com.ar/san-luis/teatro-opera?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleARCAFBleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAac-uFT9enjqIIhuj-wS69nybf2taX3dSpeuo7wVQBumtMgnMiXzDXLBlrdcbA_aem_s_D2PrnXY3crnZY6cjTtwg",
+   "img": "img/shows/sanluis-aunque-sea-todo-tour-post-go-768x1024.jpg",
+   "destacado": true
+  },
+  {
+   "dia": "02",
+   "mes": "MAR",
+   "titulo": "Lasso en vivo",
+   "tipo": "Música",
+   "lugar": "Sala Apolo",
+   "ciudad": "Barcelona, España",
+   "pais": "España",
+   "artista": "LASSO",
+   "tickets": "https://www.goliiive.com/lasso-una-mas-y-nos-vamos-en-barcelona",
+   "img": "img/shows/lasso-barcelona-02-03-2027-negro-personalizado-1080x1080-1024x1024.jpg",
+   "destacado": true
+  },
+  {
+   "dia": "03",
+   "mes": "MAR",
+   "titulo": "Lasso En vivo",
+   "tipo": "Música",
+   "lugar": "La Riviera",
+   "ciudad": "Madrid, España",
+   "pais": "España",
+   "artista": "LASSO",
+   "tickets": "https://www.goliiive.com/lasso-una-mas-y-nos-vamos-en-madrid",
+   "img": "img/shows/lasso-madrid-03-03-2027-negro-personalizado-1080x1080-1024x1024.jpg",
+   "destacado": true
+  },
+  {
+   "dia": "04",
+   "mes": "MAR",
+   "titulo": "Lasso en vivo",
+   "tipo": "Música",
+   "lugar": "Sala Moon",
+   "ciudad": "Valencia, España",
+   "pais": "España",
+   "artista": "LASSO",
+   "tickets": "https://www.goliiive.com/lasso-una-mas-y-nos-vamos-en-valencia",
+   "img": "img/shows/lasso-valencia-04-03-2027-negro-personalizado-1080x1080-1024x1024.jpg",
+   "destacado": true
+  },
+  {
+   "dia": "08",
+   "mes": "MAR",
+   "titulo": "Lasso En Vivo",
+   "tipo": "Música",
+   "lugar": "Bi Nuu",
+   "ciudad": "Berlin, Alemania",
+   "pais": "Alemania",
+   "artista": "LASSO",
+   "tickets": "https://www.goliiive.com/lasso-una-mas-y-nos-vamos-en-berlin",
+   "img": "img/shows/lasso-berlin-08-03-2027-negro-personalizado-1080x1350-819x1024.jpg",
+   "destacado": true
+  },
+  {
+   "dia": "09",
+   "mes": "MAR",
+   "titulo": "Lasso En Vivo",
+   "tipo": "Música",
+   "lugar": "La Scene Parisiene",
+   "ciudad": "Paris, Francia",
+   "pais": "Francia",
+   "artista": "LASSO",
+   "tickets": "https://www.goliiive.com/lasso-una-mas-y-nos-vamos-en-paris",
+   "img": "img/shows/lasso-paris-09-03-2027-negro-personalizado-1080x1350-819x1024.jpg",
+   "destacado": true
+  },
+  {
+   "dia": "12",
+   "mes": "MAR",
+   "titulo": "Lasso En Vivo",
+   "tipo": "Música",
+   "lugar": "Hard Club",
+   "ciudad": "Oporto, Portugal",
+   "pais": "Portugal",
+   "artista": "LASSO",
+   "tickets": "https://www.goliiive.com/lasso-una-mas-y-nos-vamos-en-oporto",
+   "img": "img/shows/lasso-oporto-12-03-2027-negro-personalizado-1080x1350-819x1024.jpg",
+   "destacado": true
+  },
+  {
+   "dia": "14",
+   "mes": "MAR",
+   "titulo": "Lasso En Vivo",
+   "tipo": "Música",
+   "lugar": "Area Zelig",
+   "ciudad": "Milan, Italia",
+   "pais": "Italia",
+   "artista": "LASSO",
+   "tickets": "https://www.goliiive.com/lasso-una-mas-y-nos-vamos-en-milan",
+   "img": "img/shows/lasso-milan-14-03-2027-negro-4x5-1080x1350-819x1024.jpg",
+   "destacado": true
+  },
+  {
+   "dia": "02",
+   "mes": "ABR",
+   "titulo": "NACHO REDONDO EN AMSTERDÁM",
+   "tipo": "Stand Up",
+   "lugar": "Southend Comedy Club",
+   "ciudad": "Amsterdám, Países Bajos",
+   "pais": "Países Bajos",
+   "artista": "Nacho Redondo",
+   "tickets": "https://www.goliiive.com/amsterdam-terapia-de-grupo-nacho-redondo",
+   "img": "img/shows/amsterdam-post-1-768x1024.jpg",
+   "destacado": false
+  },
+  {
+   "dia": "03",
+   "mes": "ABR",
+   "titulo": "Nanutria: Opiniones Varias",
+   "tipo": "Stand Up",
+   "lugar": "Auditorio CEINA",
+   "ciudad": "Santiago de Chile, Chile",
+   "pais": "Chile",
+   "artista": "Nanutria",
+   "tickets": "https://www.passline.com/eventos-plano/nanutria-opiniones-varias-en-chile",
+   "img": "img/shows/op-chile-post-819x1024.jpg",
+   "destacado": true
+  },
+  {
+   "dia": "03",
+   "mes": "ABR",
+   "titulo": "NACHO REDONDO EN PARÍS",
+   "tipo": "Stand Up",
+   "lugar": "Apollo Théâtre (Sala 360)",
+   "ciudad": "París, Francia",
+   "pais": "Francia",
+   "artista": "Nacho Redondo",
+   "tickets": "https://www.goliiive.com/paris-terapia-de-grupo-nacho-redondo",
+   "img": "img/shows/paris-2-post-768x1024.jpg",
+   "destacado": false
+  },
+  {
+   "dia": "04",
+   "mes": "ABR",
+   "titulo": "Lasso en Buenos Aires",
+   "tipo": "Música",
+   "lugar": "C Art Media",
+   "ciudad": "Buenos Aires, Argentina",
+   "pais": "Argentina",
+   "artista": "LASSO",
+   "tickets": "https://www.passline.com/eventos/lasso-una-mas-y-nos-vamos-buenos-aires",
+   "img": "img/shows/lasso-buenos-aires-04-04-2027-blanco-personalizado-1080x1350-819x1024.jpg",
+   "destacado": true
+  },
+  {
+   "dia": "04",
+   "mes": "ABR",
+   "titulo": "NACHO REDONDO EN ZURICH",
+   "tipo": "Stand Up",
+   "lugar": "ComedyHaus",
+   "ciudad": "Zurich, Suiza",
+   "pais": "Suiza",
+   "artista": "Nacho Redondo",
+   "tickets": "https://www.goliiive.com/zurich-terapia-de-grupo-nacho-redondo",
+   "img": "img/shows/zurich-post-768x1024.jpg",
+   "destacado": false
+  },
+  {
+   "dia": "06",
+   "mes": "ABR",
+   "titulo": "Lasso en Montevideo",
+   "tipo": "Música",
+   "lugar": "Teatro Movie",
+   "ciudad": "Montevideo, Uruguay",
+   "pais": "Uruguay",
+   "artista": "LASSO",
+   "tickets": "https://www.passline.com/eventos/lasso-una-mas-y-nos-vamos-en-montevideo",
+   "img": "img/shows/lasso-la-paz-08-04-2027-blanco-personalizado-1080x1350-819x1024.jpg",
+   "destacado": true
+  },
+  {
+   "dia": "07",
+   "mes": "ABR",
+   "titulo": "NACHO REDONDO EN BERLÍN",
+   "tipo": "Stand Up",
+   "lugar": "Quatsch Comedy Club",
+   "ciudad": "Berlín, Alemania",
+   "pais": "Alemania",
+   "artista": "Nacho Redondo",
+   "tickets": "https://www.goliiive.com/berlin-terapia-de-grupo-nacho-redondo",
+   "img": "img/shows/berlin-post-768x1024.jpg",
+   "destacado": false
+  },
+  {
+   "dia": "08",
+   "mes": "ABR",
+   "titulo": "Lasso en La Paz",
+   "tipo": "Música",
+   "lugar": "Salón Arena La Paz | Campo Ferial Chuquiago Marka",
+   "ciudad": "La Paz, Bolivia",
+   "pais": "Bolivia",
+   "artista": "LASSO",
+   "tickets": "https://www.passline.com/eventos/lasso-una-mas-y-nos-vamos-en-la-paz",
+   "img": "img/shows/lasso-la-paz-08-04-2027-blanco-personalizado-1080x1350-819x1024.jpg",
+   "destacado": true
+  },
+  {
+   "dia": "10",
+   "mes": "ABR",
+   "titulo": "Lasso en Santiago de Chile",
+   "tipo": "Música",
+   "lugar": "Teatro Teletón",
+   "ciudad": "Stgo. de Chile, Chile",
+   "pais": "Chile",
+   "artista": "LASSO",
+   "tickets": "https://www.passline.com/eventos/lasso-una-mas-y-nos-vamos-en-santiago-de-chile",
+   "img": "img/shows/lasso-santiago-de-chile-10-04-2027-blanco-personalizado-1080x1350-819x1024.jpg",
+   "destacado": true
+  },
+  {
+   "dia": "10",
+   "mes": "ABR",
+   "titulo": "NACHO REDONDO EN MILÁN",
+   "tipo": "Stand Up",
+   "lugar": "Zelig",
+   "ciudad": "Milán, Italia",
+   "pais": "Italia",
+   "artista": "Nacho Redondo",
+   "tickets": "https://www.goliiive.com/milan-terapia-de-grupo-nacho-redondo",
+   "img": "img/shows/milan-post-768x1024.jpg",
+   "destacado": false
+  },
+  {
+   "dia": "12",
+   "mes": "ABR",
+   "titulo": "NACHO REDONDO EN LISBOA",
+   "tipo": "Stand Up",
+   "lugar": "Municipal Auditorium of Ruy de Carvalho",
+   "ciudad": "Lisboa, Portugal",
+   "pais": "Portugal",
+   "artista": "Nacho Redondo",
+   "tickets": "https://ticketes.com/evento/terapia-de-grupo-nacho-redondo-lisboa",
+   "img": "img/shows/lisboa-post-768x1024.jpg",
+   "destacado": false
+  },
+  {
+   "dia": "16",
+   "mes": "ABR",
+   "titulo": "NACHO REDONDO EN BARCELONA",
+   "tipo": "Stand Up",
+   "lugar": "Teatre Borràs",
+   "ciudad": "Barcelona, España",
+   "pais": "España",
+   "artista": "Nacho Redondo",
+   "tickets": "https://www.goliiive.com/barcelona-terapia-de-grupo-nacho-redondo",
+   "img": "img/shows/barcelona-post-768x1024.jpg",
+   "destacado": false
+  },
+  {
+   "dia": "17",
+   "mes": "ABR",
+   "titulo": "NACHO REDONDO EN VALENCIA",
+   "tipo": "Stand Up",
+   "lugar": "Teatro Flumen",
+   "ciudad": "Valencia, España",
+   "pais": "España",
+   "artista": "Nacho Redondo",
+   "tickets": "https://www.goliiive.com/valencia-terapia-de-grupo-nacho-redondo",
+   "img": "img/shows/valencia-2-post-768x1024.jpg",
+   "destacado": false
+  },
+  {
+   "dia": "18",
+   "mes": "ABR",
+   "titulo": "NACHO REDONDO EN MADRID",
+   "tipo": "Stand Up",
+   "lugar": "Teatro Capitol",
+   "ciudad": "MADRID, España",
+   "pais": "España",
+   "artista": "Nacho Redondo",
+   "tickets": "https://www.goliiive.com/madrid-terapia-de-grupo-nacho-redondo",
+   "img": "img/shows/madrid-post-768x1024.jpg",
+   "destacado": false
+  },
+  {
+   "dia": "20",
+   "mes": "ABR",
+   "titulo": "NACHO REDONDO EN BILBAO",
+   "tipo": "Stand Up",
+   "lugar": "Bilborock",
+   "ciudad": "Bilbao, España",
+   "pais": "España",
+   "artista": "",
+   "tickets": "https://www.goliiive.com/bilbao-terapia-de-grupo-nacho-redondo",
+   "img": "img/shows/bilbao-2-post-768x1024.jpg",
+   "destacado": false
+  },
+  {
+   "dia": "22",
+   "mes": "ABR",
+   "titulo": "NACHO REDONDO EN SEVILLA",
+   "tipo": "Stand Up",
+   "lugar": "Teatro Triana",
+   "ciudad": "Sevilla, España",
+   "pais": "España",
+   "artista": "Nacho Redondo",
+   "tickets": "https://www.goliiive.com/sevilla-terapia-de-grupo-nacho-redondo",
+   "img": "img/shows/sevilla-post-768x1024.jpg",
+   "destacado": false
+  }
+ ],
+ "talentos": [
+  {
+   "nombre": "LASSO",
+   "pais": "Venezuela",
+   "img": "img/talentos/lasso.jpg"
+  },
+  {
+   "nombre": "George Harris",
+   "pais": "Venezuela",
+   "img": "img/talentos/george-harris.jpg"
+  },
+  {
+   "nombre": "Ocean Alley",
+   "pais": "Australia",
+   "img": "img/talentos/ocean-alley.jpg"
+  },
+  {
+   "nombre": "Rawayana",
+   "pais": "Venezuela",
+   "img": "img/talentos/rawayana.jpg"
+  },
+  {
+   "nombre": "Roc Marciano",
+   "pais": "Estados Unidos",
+   "img": "img/talentos/roc-marciano.jpg"
+  },
+  {
+   "nombre": "ALOK",
+   "pais": "Estados Unidos",
+   "img": "img/talentos/alok.jpg"
+  },
+  {
+   "nombre": "Nacho Redondo",
+   "pais": "Venezuela",
+   "img": "img/talentos/nacho-redondo.jpg"
+  },
+  {
+   "nombre": "Aterciopelados",
+   "pais": "Colombia",
+   "img": "img/talentos/aterciopelados.jpg"
+  },
+  {
+   "nombre": "Me La Hiciste",
+   "pais": "Venezuela",
+   "img": "img/talentos/me-la-hiciste.jpg"
+  },
+  {
+   "nombre": "Akapellah",
+   "pais": "Venezuela",
+   "img": "img/talentos/akapellah.jpg"
+  },
+  {
+   "nombre": "Jóse Rafael Guzmán",
+   "pais": "Venezuela",
+   "img": "img/talentos/jose-rafael-guzman.jpg"
+  },
+  {
+   "nombre": "Los Mesoneros",
+   "pais": "Venezuela",
+   "img": "img/talentos/los-mesoneros.jpg"
+  },
+  {
+   "nombre": "Clara Ulrich",
+   "pais": "Argentina",
+   "img": "img/talentos/clara-ulrich.jpg"
+  },
+  {
+   "nombre": "Daniel Enrique",
+   "pais": "Venezuela",
+   "img": "img/talentos/daniel-enrique.jpg"
+  },
+  {
+   "nombre": "Lil Supa'",
+   "pais": "Venezuela",
+   "img": "img/talentos/lil-supa.jpg"
+  },
+  {
+   "nombre": "Escuela de Nada",
+   "pais": "Venezuela",
+   "img": "img/talentos/escuela-de-nada.jpg"
+  },
+  {
+   "nombre": "Apache",
+   "pais": "Venezuela",
+   "img": "img/talentos/apache.jpg"
+  },
+  {
+   "nombre": "Lagos",
+   "pais": "Venezuela",
+   "img": "img/talentos/lagos.jpg"
+  },
+  {
+   "nombre": "Jack Russell",
+   "pais": "Venezuela",
+   "img": "img/talentos/jack-russell.jpg"
+  },
+  {
+   "nombre": "Viniloversus",
+   "pais": "Venezuela",
+   "img": "img/talentos/viniloversus.jpg"
+  },
+  {
+   "nombre": "Candy66",
+   "pais": "Venezuela",
+   "img": "img/talentos/candy66.jpg"
+  },
+  {
+   "nombre": "Voz Veis",
+   "pais": "Venezuela",
+   "img": "img/talentos/voz-veis.jpg"
+  },
+  {
+   "nombre": "Robleis",
+   "pais": "Argentina",
+   "img": "img/talentos/robleis.jpg"
+  },
+  {
+   "nombre": "Chris Andrade",
+   "pais": "Venezuela",
+   "img": "img/talentos/chris-andrade.jpg"
+  },
+  {
+   "nombre": "Zapato3",
+   "pais": "Venezuela",
+   "img": "img/talentos/zapato3.jpg"
+  },
+  {
+   "nombre": "Jean Mary",
+   "pais": "Venezuela",
+   "img": "img/talentos/jean-mary.jpg"
+  },
+  {
+   "nombre": "Nadia María",
+   "pais": "Venezuela",
+   "img": "img/talentos/nadia-maria.jpg"
+  },
+  {
+   "nombre": "Comida para Llevar",
+   "pais": "Venezuela",
+   "img": "img/talentos/comida-para-llevar.jpg"
+  },
+  {
+   "nombre": "Daniel Pistola",
+   "pais": "Venezuela",
+   "img": "img/talentos/daniel-pistola.jpg"
+  },
+  {
+   "nombre": "Chuchú Bermudas",
+   "pais": "Venezuela",
+   "img": "img/talentos/chuchu-bermudas.jpg"
+  },
+  {
+   "nombre": "Gabo Ruiz",
+   "pais": "Venezuela",
+   "img": "img/talentos/gabo-ruiz.jpg"
+  },
+  {
+   "nombre": "Alex Goncalves",
+   "pais": "Venezuela",
+   "img": "img/talentos/alex-goncalves.jpg"
+  },
+  {
+   "nombre": "Domingo Mondongo",
+   "pais": "Venezuela",
+   "img": "img/talentos/domingo-mondongo.jpg"
+  },
+  {
+   "nombre": "Reke",
+   "pais": "Venezuela",
+   "img": "img/talentos/reke.jpg"
+  },
+  {
+   "nombre": "Vero Gómez",
+   "pais": "Venezuela",
+   "img": "img/talentos/vero-gomez.jpg"
+  },
+  {
+   "nombre": "Ni Me Ladilles",
+   "pais": "Venezuela",
+   "img": "img/talentos/ni-me-ladilles.jpg"
+  },
+  {
+   "nombre": "Ana María Simón",
+   "pais": "Venezuela",
+   "img": "img/talentos/ana-maria-simon.jpg"
+  },
+  {
+   "nombre": "El Cuartico",
+   "pais": "Venezuela",
+   "img": "img/talentos/el-cuartico.jpg"
+  },
+  {
+   "nombre": "McKlopedia",
+   "pais": "Venezuela",
+   "img": "img/talentos/mcklopedia.jpg"
+  },
+  {
+   "nombre": "Ale Otero",
+   "pais": "Venezuela",
+   "img": "img/talentos/ale-otero.jpg"
+  },
+  {
+   "nombre": "Danny Ocean",
+   "pais": "Venezuela",
+   "img": "img/talentos/danny-ocean.jpg"
+  },
+  {
+   "nombre": "Jasy & Neisser",
+   "pais": "Venezuela",
+   "img": "img/talentos/jasy-neisser.jpg"
+  },
+  {
+   "nombre": "Judy Buendía",
+   "pais": "Venezuela",
+   "img": "img/talentos/judy-buendia.jpg"
+  },
+  {
+   "nombre": "Led Varela",
+   "pais": "Venezuela",
+   "img": "img/talentos/led-varela.jpg"
+  },
+  {
+   "nombre": "Manuel Angel Redondo",
+   "pais": "Venezuela",
+   "img": "img/talentos/manuel-angel-redondo.jpg"
+  },
+  {
+   "nombre": "Manuel y Samuel",
+   "pais": "Venezuela",
+   "img": "img/talentos/manuel-y-samuel.jpg"
+  },
+  {
+   "nombre": "Nanutria",
+   "pais": "Venezuela",
+   "img": "img/talentos/nanutria.jpg"
+  },
+  {
+   "nombre": "Orestes Gómez",
+   "pais": "Venezuela",
+   "img": "img/talentos/orestes-gomez.jpg"
+  },
+  {
+   "nombre": "San Luis",
+   "pais": "Venezuela",
+   "img": "img/talentos/san-luis.jpg"
+  }
+ ],
+ "videos": [
+  {
+   "id": "4m6LpLHwUpQ",
+   "tipo": "Música",
+   "titulo": "Zapato3",
+   "detalle": "Santiago de Chile · 9 de mayo de 2026"
+  },
+  {
+   "id": "bEiya8ra_rc",
+   "tipo": "Música",
+   "titulo": "Apa y Reke",
+   "detalle": "Santiago de Chile · 7 de marzo de 2026"
+  },
+  {
+   "id": "DOp3GjtNiok",
+   "tipo": "Stand Up",
+   "titulo": "Jóse Rafael Guzmán",
+   "detalle": "Cositas Bonitas Tour · Buenos Aires"
+  }
+ ]
+}

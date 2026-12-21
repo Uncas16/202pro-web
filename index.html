@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>202 Producciones · 20 años amplificando talentos hispanos</title>
+<meta name="description" content="Productora internacional con base en Chile. Producimos y promovemos Stand Up, Música y Conferencias de talentos hispanos en Latinoamérica y Europa.">
+<meta property="og:title" content="202 Producciones · 20 años amplificando talentos hispanos">
+<meta property="og:description" content="Impulsamos talentos hispanos por el mundo.">
+<meta property="og:image" content="img/fotos/portada.jpg">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --negro:#0a0a0a; --carbon:#141414; --grafito:#1d1d1d; --gris:#2a2a2a;
+  --linea:#2f2f2f; --texto:#f4f4f4; --suave:#a3a3a3; --rojo:#e3141b; --rojo-claro:#ff3b41;
+  --titulo:'Poppins',Helvetica,Arial,sans-serif; --cuerpo:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --ancho:1180px; --radio:12px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--negro);color:var(--texto);font:400 16px/1.6 var(--cuerpo);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.contenedor{width:min(var(--ancho),100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--titulo);font-weight:900;line-height:1.05;text-transform:uppercase;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.2vw,48px)}
+.rojo{color:var(--rojo-claro)}
+.etiqueta{font:600 12px/1 var(--cuerpo);letter-spacing:.18em;text-transform:uppercase;color:var(--rojo-claro)}
+section{position:relative}
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 24px;border-radius:999px;font:700 13px/1 var(--titulo);letter-spacing:.08em;text-transform:uppercase;border:2px solid var(--rojo);color:#fff;background:transparent;cursor:pointer;transition:background .2s,color .2s}
+.boton:hover,.boton:focus-visible{background:var(--rojo);color:#fff}
+.boton--lleno{background:var(--rojo);color:#fff}
+.boton--lleno:hover{background:#fff;border-color:#fff;color:#111}
+:focus-visible{outline:2px solid var(--rojo);outline-offset:3px}
+
+/* ---------- Cabecera ---------- */
+.cabecera{position:fixed;inset:0 0 auto;z-index:50;transition:background .25s,border-color .25s;border-bottom:1px solid transparent}
+.cabecera.solida{background:rgba(10,10,10,.92);backdrop-filter:blur(8px);border-color:var(--linea)}
+.cabecera .contenedor{display:flex;align-items:center;justify-content:space-between;height:72px}
+.cabecera__logo img{height:40px;width:auto}
+.menu{display:flex;gap:32px;list-style:none}
+.menu a{font:600 13px/1 var(--titulo);letter-spacing:.12em;text-transform:uppercase;color:#d6d6d6}
+.menu a:hover{color:var(--rojo)}
+.cabecera .boton{height:40px;padding:0 18px;font-size:12px}
+.hamburguesa{display:none;background:none;border:0;color:#fff;width:44px;height:44px;cursor:pointer}
+.hamburguesa span{display:block;width:24px;height:2px;background:currentColor;margin:5px auto;transition:transform .2s,opacity .2s}
+
+/* ---------- Puntos laterales (estilo plantilla) ---------- */
+.puntos{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:40;display:flex;flex-direction:column;gap:14px;list-style:none}
+.puntos a{display:block;width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.35);transition:background .2s,transform .2s}
+.puntos a.activo{background:#fff;transform:scale(1.35)}
+.puntos a:hover{background:var(--rojo)}
+
+/* ---------- Portada ---------- */
+.portada{min-height:100svh;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(90deg,rgba(10,10,10,.92) 0%,rgba(10,10,10,.6) 55%,rgba(10,10,10,.35) 100%),linear-gradient(0deg,var(--negro) 0%,rgba(10,10,10,0) 30%),url(img/fotos/portada.jpg) center/cover no-repeat;padding:120px 0 64px}
+.portada .contenedor{display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:48px}
+.portada h1{font-size:clamp(40px,6.2vw,84px)}
+.portada p{max-width:500px;margin-top:24px;color:#cfcfcf;font-size:18px}
+.portada__acciones{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.portada__marca{justify-self:end;width:min(340px,100%)}
+.cifras{display:flex;gap:56px;margin-top:72px;padding-top:28px;border-top:1px solid rgba(255,255,255,.15);grid-column:1/-1}
+.cifras strong{display:block;font:900 40px/1 var(--titulo)}
+.cifras span{font:600 12px/1 var(--cuerpo);letter-spacing:.16em;text-transform:uppercase;color:var(--suave)}
+
+/* ---------- Próximos shows ---------- */
+.shows{background:var(--carbon);padding:104px 0}
+.cabeza{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.cabeza p{color:var(--suave);margin-top:10px}
+.filtros{display:flex;gap:8px;flex-wrap:wrap}
+.filtro{height:36px;padding:0 16px;border-radius:999px;border:1px solid var(--linea);background:transparent;color:#d6d6d6;font:600 12px/1 var(--cuerpo);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.filtro:hover{border-color:#666}
+.filtro[aria-pressed="true"]{background:#fff;color:#000;border-color:#fff}
+.filtros__sep{width:1px;background:var(--linea);margin:0 6px}
+.lista{display:grid;gap:12px;list-style:none}
+.evento{display:grid;grid-template-columns:72px 76px 1fr auto;align-items:center;gap:24px;background:var(--negro);border-radius:var(--radio);padding:18px 24px 18px 22px;border:1px solid transparent;transition:border-color .2s}
+.evento:hover{border-color:#333}
+.evento[hidden]{display:none}
+.evento__fecha{font-family:var(--titulo);text-align:left}
+.evento__fecha b{display:block;font-size:36px;font-weight:900;line-height:1}
+.evento__fecha span{font-size:12px;font-weight:800;letter-spacing:.14em}
+.evento__afiche{width:76px;height:76px;border-radius:8px;object-fit:cover;background:var(--gris)}
+.evento h3{font-size:clamp(17px,1.8vw,21px);font-weight:800}
+.evento__tipo{display:inline-block;margin-top:6px;font:600 12px/1 var(--cuerpo);letter-spacing:.14em;text-transform:uppercase;color:var(--rojo-claro)}
+.evento__lugar{display:flex;gap:6px;align-items:baseline;margin-top:8px;font-size:14px;color:var(--suave)}
+.evento__lugar svg{flex:none;position:relative;top:2px}
+.evento .boton{height:42px;font-size:12px}
+.mas{display:flex;justify-content:center;margin-top:32px}
+.vacio{color:var(--suave);text-align:center;padding:32px 0}
+
+/* ---------- Somos ---------- */
+.somos{padding:150px 0 120px;background:linear-gradient(90deg,rgba(10,10,10,.9) 0%,rgba(10,10,10,.55) 60%,rgba(10,10,10,.3) 100%),linear-gradient(0deg,rgba(10,10,10,.9),rgba(10,10,10,0) 45%),url(img/fotos/microfono.jpg) center/cover no-repeat}
+.somos__intro{max-width:760px}
+.somos__intro h2{font-size:clamp(34px,4.6vw,60px);margin-top:14px}
+.somos__intro p{margin-top:24px;font-size:19px;color:#dcdcdc}
+.pilares{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:80px;list-style:none}
+.pilares li{border-top:2px solid var(--rojo);padding-top:22px}
+.pilares h3{font-size:19px;font-weight:800}
+.pilares p{margin-top:12px;color:#cfcfcf;font-size:15px}
+.tira{display:grid;grid-template-columns:repeat(4,1fr)}
+.tira img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+
+/* ---------- Talentos ---------- */
+.talentos{padding:104px 0;background:var(--negro)}
+.rejilla{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;list-style:none}
+.talento{position:relative;border-radius:10px;overflow:hidden;background:var(--grafito)}
+.talento[hidden]{display:none}
+.talento img{width:100%;aspect-ratio:3/4;object-fit:cover;filter:grayscale(1);transition:filter .3s,transform .4s}
+.talento a:hover img,.talento a:focus-visible img{filter:none;transform:scale(1.04)}
+.talento div{position:absolute;inset:auto 0 0;padding:40px 12px 12px;background:linear-gradient(0deg,rgba(0,0,0,.9),transparent)}
+.talento h3{font-size:14px;font-weight:800;line-height:1.15}
+.talento span{font-size:12px;color:var(--suave)}
+
+/* ---------- Audiovisual ---------- */
+.audiovisual{padding:104px 0;background:var(--carbon)}
+.videos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;list-style:none}
+.video__marco{position:relative;aspect-ratio:16/9;border-radius:var(--radio);overflow:hidden;background:#000 center/cover no-repeat}
+.video__marco button{position:absolute;inset:0;width:100%;border:0;background:rgba(0,0,0,.35);cursor:pointer;display:grid;place-items:center;transition:background .2s}
+.video__marco button:hover{background:rgba(0,0,0,.15)}
+.video__marco button span{width:64px;height:64px;border-radius:50%;background:var(--rojo);display:grid;place-items:center}
+.video__marco iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.videos h3{font-size:16px;font-weight:800;margin-top:16px}
+.videos p{font-size:14px;color:var(--suave);margin-top:4px}
+
+/* ---------- Alcance ---------- */
+.alcance{padding:104px 0;background:var(--negro)}
+.alcance .contenedor{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
+.alcance img{width:100%;opacity:.9}
+.ciudades{margin-top:18px;color:#cfcfcf}
+.regiones{list-style:none;display:grid;gap:22px;margin-top:28px}
+.regiones b{display:block;font:800 13px/1 var(--titulo);letter-spacing:.14em;text-transform:uppercase;color:var(--rojo-claro);margin-bottom:8px}
+.regiones span{color:#d6d6d6}
+
+/* ---------- Contacto (estilo plantilla) ---------- */
+.contacto{padding:104px 0;background:var(--gris)}
+.contacto .contenedor{display:grid;grid-template-columns:1fr 1.6fr;gap:56px;align-items:start}
+.contacto__texto p{font-size:17px;color:#e2e2e2}
+.contacto__texto p b{color:#fff}
+.contacto__texto hr{border:0;border-top:2px solid var(--rojo);width:100%;margin:24px 0}
+.contacto__texto ul{list-style:none;display:grid;gap:10px;font-weight:600}
+.contacto__texto ul a:hover{color:var(--rojo)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font:600 12px/1 var(--cuerpo);letter-spacing:.12em;text-transform:uppercase;color:#cfcfcf}
+.campo-ancho{grid-column:1/-1}
+input,select,textarea{width:100%;font:400 15px/1.4 var(--cuerpo);color:#111;background:#ededed;border:0;border-radius:8px;padding:13px 14px}
+textarea{min-height:140px;resize:vertical}
+form .boton{justify-self:center;grid-column:1/-1;margin-top:6px;min-width:180px}
+.nota{grid-column:1/-1;text-align:center;font-size:13px;color:var(--suave)}
+
+/* ---------- Pie ---------- */
+.pie{background:var(--carbon);padding:72px 0 40px;text-align:center}
+.pie__logo{width:280px;margin:0 auto}
+.pie__fila{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:56px;text-align:left}
+.redes{display:flex;gap:12px;list-style:none}
+.redes a{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:#fff;color:#111;transition:background .2s}
+.redes a:hover{background:var(--rojo)}
+.pie__lema{text-align:right}
+.pie__lema strong{font:800 20px/1.2 var(--titulo)}
+.pie__lema p{font-size:14px;color:var(--suave);margin-top:6px}
+.pie__lema a{color:var(--rojo-claro)}
+.pie__menu{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;list-style:none;margin-top:40px;padding-top:28px;border-top:1px solid var(--linea);font-size:14px;color:var(--suave)}
+.pie__menu a:hover{color:#fff}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1080px){
+  .rejilla{grid-template-columns:repeat(4,1fr)}
+  .menu{gap:22px}
+}
+@media (max-width:900px){
+  .puntos{display:none}
+  .menu,.cabecera .boton{display:none}
+  .hamburguesa{display:block}
+  .cabecera.abierta{background:var(--negro)}
+  .cabecera.abierta .menu{display:flex;flex-direction:column;position:absolute;top:72px;left:0;right:0;background:var(--negro);padding:12px 24px 28px;gap:0;border-bottom:1px solid var(--linea)}
+  .cabecera.abierta .menu a{display:block;padding:16px 0;font-size:15px;border-bottom:1px solid var(--linea)}
+  .cabecera.abierta .hamburguesa span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .cabecera.abierta .hamburguesa span:nth-child(2){opacity:0}
+  .cabecera.abierta .hamburguesa span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .portada .contenedor{grid-template-columns:1fr}
+  .portada__marca{display:none}
+  .cifras{gap:32px;margin-top:48px}
+  .pilares{grid-template-columns:1fr;gap:32px;margin-top:56px}
+  .tira{grid-template-columns:repeat(2,1fr)}
+  .videos{grid-template-columns:1fr}
+  .alcance .contenedor,.contacto .contenedor{grid-template-columns:1fr}
+  .rejilla{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:640px){
+  .contenedor{width:calc(100% - 32px)}
+  .shows,.talentos,.audiovisual,.alcance,.contacto{padding:72px 0}
+  .somos{padding:96px 0 80px}
+  .cifras strong{font-size:30px}
+  .evento{grid-template-columns:56px 1fr;gap:14px 16px;padding:16px}
+  .evento__afiche{display:none}
+  .evento__fecha b{font-size:30px}
+  .evento .boton{grid-column:1/-1;width:100%}
+  .rejilla{grid-template-columns:repeat(2,1fr)}
+  form{grid-template-columns:1fr}
+  .pie__fila{flex-direction:column;text-align:center}
+  .pie__lema{text-align:center}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="cabecera" id="cabecera">
+  <div class="contenedor">
+    <a class="cabecera__logo" href="#inicio" aria-label="202 Producciones, inicio"><img src="img/202-logo-horizontal.png" alt="202 Producciones" width="105" height="40"></a>
+    <nav aria-label="Principal">
+      <ul class="menu" id="menu">
+        <li><a href="#shows">Shows</a></li>
+        <li><a href="#talentos">Talentos</a></li>
+        <li><a href="#somos">Nosotros</a></li>
+        <li><a href="#audiovisual">Audiovisual</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <a class="boton boton--lleno" href="#shows">Comprar tickets</a>
+    <button class="hamburguesa" id="hamburguesa" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<ul class="puntos" aria-label="Secciones">
+  <li><a href="#inicio" aria-label="Inicio"></a></li>
+  <li><a href="#shows" aria-label="Próximos shows"></a></li>
+  <li><a href="#somos" aria-label="Nosotros"></a></li>
+  <li><a href="#talentos" aria-label="Talentos"></a></li>
+  <li><a href="#audiovisual" aria-label="Audiovisual"></a></li>
+  <li><a href="#alcance" aria-label="Alcance"></a></li>
+  <li><a href="#contacto" aria-label="Contacto"></a></li>
+</ul>
+
+<main>
+<section class="portada" id="inicio">
+  <div class="contenedor">
+    <div>
+      <h1>20 años amplificando <span class="rojo">talentos hispanos</span></h1>
+      <p>Productora internacional con base en Chile. Producimos, promovemos e impulsamos Stand Up, Música y Conferencias en Latinoamérica y Europa.</p>
+      <div class="portada__acciones">
+        <a class="boton boton--lleno" href="#shows">Ver próximos shows</a>
+        <a class="boton" href="#contacto">Agenda una reunión</a>
+      </div>
+    </div>
+    <img class="portada__marca" src="img/202-logo-apilado.png" alt="" width="340" height="318">
+    <div class="cifras">
+      <div><strong>20</strong><span>Años</span></div>
+      <div><strong>1.000+</strong><span>Shows producidos</span></div>
+      <div><strong>15</strong><span>Países</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="shows" id="shows">
+  <div class="contenedor">
+    <div class="cabeza">
+      <div>
+        <span class="etiqueta">Agenda 2027</span>
+        <h2>Próximos shows</h2>
+        <p id="contador">25 shows en 12 países</p>
+      </div>
+      <div class="filtros" role="group" aria-label="Filtrar shows">
+        <button class="filtro" data-mes="" aria-pressed="true">Todos</button>
+        <button class="filtro" data-mes="FEB" aria-pressed="false">Febrero</button>
+        <button class="filtro" data-mes="MAR" aria-pressed="false">Marzo</button>
+        <button class="filtro" data-mes="ABR" aria-pressed="false">Abril</button>
+        <span class="filtros__sep" aria-hidden="true"></span>
+        <button class="filtro" data-tipo="Stand Up" aria-pressed="false">Stand Up</button>
+        <button class="filtro" data-tipo="Música" aria-pressed="false">Música</button>
+      </div>
+    </div>
+    <ul class="lista" id="lista">
+      <li class="evento" data-mes="FEB" data-tipo="Stand Up">
+        <div class="evento__fecha"><b>13</b><span>FEB</span></div>
+        <img class="evento__afiche" src="img/shows/poly-diaz-panama.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>Poly Díaz Tour 2027</h3>
+          <span class="evento__tipo">Stand Up</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Ateneo Ciudad del Saber · 8:00 pm · Ciudad de Panamá, Panamá</p>
+        </div>
+        <a class="boton" href="https://www.goliiive.com/poly-diaz-tour-2026-panama" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="FEB" data-tipo="Música">
+        <div class="evento__fecha"><b>19</b><span>FEB</span></div>
+        <img class="evento__afiche" src="img/shows/sanluis-aunque-sea-todo-tour-post-go-768x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>SANLUIS EN VIVO · BUENOS AIRES</h3>
+          <span class="evento__tipo">Música</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Teatro Opera · Buenos Aires, Argentina</p>
+        </div>
+        <a class="boton" href="https://www.ticketek.com.ar/san-luis/teatro-opera?utm_source=ig&amp;utm_medium=social&amp;utm_content=link_in_bio&amp;fbclid=PAdGRleARCAFBleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAac-uFT9enjqIIhuj-wS69nybf2taX3dSpeuo7wVQBumtMgnMiXzDXLBlrdcbA_aem_s_D2PrnXY3crnZY6cjTtwg" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="MAR" data-tipo="Música">
+        <div class="evento__fecha"><b>02</b><span>MAR</span></div>
+        <img class="evento__afiche" src="img/shows/lasso-barcelona-02-03-2027-negro-personalizado-1080x1080-1024x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>Lasso en vivo</h3>
+          <span class="evento__tipo">Música</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Sala Apolo · Barcelona, España</p>
+        </div>
+        <a class="boton" href="https://www.goliiive.com/lasso-una-mas-y-nos-vamos-en-barcelona" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="MAR" data-tipo="Música">
+        <div class="evento__fecha"><b>03</b><span>MAR</span></div>
+        <img class="evento__afiche" src="img/shows/lasso-madrid-03-03-2027-negro-personalizado-1080x1080-1024x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>Lasso En vivo</h3>
+          <span class="evento__tipo">Música</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>La Riviera · Madrid, España</p>
+        </div>
+        <a class="boton" href="https://www.goliiive.com/lasso-una-mas-y-nos-vamos-en-madrid" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="MAR" data-tipo="Música">
+        <div class="evento__fecha"><b>04</b><span>MAR</span></div>
+        <img class="evento__afiche" src="img/shows/lasso-valencia-04-03-2027-negro-personalizado-1080x1080-1024x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>Lasso en vivo</h3>
+          <span class="evento__tipo">Música</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Sala Moon · Valencia, España</p>
+        </div>
+        <a class="boton" href="https://www.goliiive.com/lasso-una-mas-y-nos-vamos-en-valencia" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="MAR" data-tipo="Música">
+        <div class="evento__fecha"><b>08</b><span>MAR</span></div>
+        <img class="evento__afiche" src="img/shows/lasso-berlin-08-03-2027-negro-personalizado-1080x1350-819x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>Lasso En Vivo</h3>
+          <span class="evento__tipo">Música</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Bi Nuu · Berlin, Alemania</p>
+        </div>
+        <a class="boton" href="https://www.goliiive.com/lasso-una-mas-y-nos-vamos-en-berlin" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="MAR" data-tipo="Música">
+        <div class="evento__fecha"><b>09</b><span>MAR</span></div>
+        <img class="evento__afiche" src="img/shows/lasso-paris-09-03-2027-negro-personalizado-1080x1350-819x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>Lasso En Vivo</h3>
+          <span class="evento__tipo">Música</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>La Scene Parisiene · Paris, Francia</p>
+        </div>
+        <a class="boton" href="https://www.goliiive.com/lasso-una-mas-y-nos-vamos-en-paris" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="MAR" data-tipo="Música">
+        <div class="evento__fecha"><b>12</b><span>MAR</span></div>
+        <img class="evento__afiche" src="img/shows/lasso-oporto-12-03-2027-negro-personalizado-1080x1350-819x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>Lasso En Vivo</h3>
+          <span class="evento__tipo">Música</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Hard Club · Oporto, Portugal</p>
+        </div>
+        <a class="boton" href="https://www.goliiive.com/lasso-una-mas-y-nos-vamos-en-oporto" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="MAR" data-tipo="Música">
+        <div class="evento__fecha"><b>14</b><span>MAR</span></div>
+        <img class="evento__afiche" src="img/shows/lasso-milan-14-03-2027-negro-4x5-1080x1350-819x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>Lasso En Vivo</h3>
+          <span class="evento__tipo">Música</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Area Zelig · Milan, Italia</p>
+        </div>
+        <a class="boton" href="https://www.goliiive.com/lasso-una-mas-y-nos-vamos-en-milan" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="ABR" data-tipo="Stand Up">
+        <div class="evento__fecha"><b>02</b><span>ABR</span></div>
+        <img class="evento__afiche" src="img/shows/amsterdam-post-1-768x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>NACHO REDONDO EN AMSTERDÁM</h3>
+          <span class="evento__tipo">Stand Up</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Southend Comedy Club · Amsterdám, Países Bajos</p>
+        </div>
+        <a class="boton" href="https://www.goliiive.com/amsterdam-terapia-de-grupo-nacho-redondo" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="ABR" data-tipo="Stand Up">
+        <div class="evento__fecha"><b>03</b><span>ABR</span></div>
+        <img class="evento__afiche" src="img/shows/op-chile-post-819x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>Nanutria: Opiniones Varias</h3>
+          <span class="evento__tipo">Stand Up</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Auditorio CEINA · Santiago de Chile, Chile</p>
+        </div>
+        <a class="boton" href="https://www.passline.com/eventos-plano/nanutria-opiniones-varias-en-chile" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="ABR" data-tipo="Stand Up">
+        <div class="evento__fecha"><b>03</b><span>ABR</span></div>
+        <img class="evento__afiche" src="img/shows/paris-2-post-768x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>NACHO REDONDO EN PARÍS</h3>
+          <span class="evento__tipo">Stand Up</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Apollo Théâtre (Sala 360) · París, Francia</p>
+        </div>
+        <a class="boton" href="https://www.goliiive.com/paris-terapia-de-grupo-nacho-redondo" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="ABR" data-tipo="Música">
+        <div class="evento__fecha"><b>04</b><span>ABR</span></div>
+        <img class="evento__afiche" src="img/shows/lasso-buenos-aires-04-04-2027-blanco-personalizado-1080x1350-819x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>Lasso en Buenos Aires</h3>
+          <span class="evento__tipo">Música</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>C Art Media · Buenos Aires, Argentina</p>
+        </div>
+        <a class="boton" href="https://www.passline.com/eventos/lasso-una-mas-y-nos-vamos-buenos-aires" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="ABR" data-tipo="Stand Up">
+        <div class="evento__fecha"><b>04</b><span>ABR</span></div>
+        <img class="evento__afiche" src="img/shows/zurich-post-768x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>NACHO REDONDO EN ZURICH</h3>
+          <span class="evento__tipo">Stand Up</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>ComedyHaus · Zurich, Suiza</p>
+        </div>
+        <a class="boton" href="https://www.goliiive.com/zurich-terapia-de-grupo-nacho-redondo" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="ABR" data-tipo="Música">
+        <div class="evento__fecha"><b>06</b><span>ABR</span></div>
+        <img class="evento__afiche" src="img/shows/lasso-la-paz-08-04-2027-blanco-personalizado-1080x1350-819x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>Lasso en Montevideo</h3>
+          <span class="evento__tipo">Música</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Teatro Movie · Montevideo, Uruguay</p>
+        </div>
+        <a class="boton" href="https://www.passline.com/eventos/lasso-una-mas-y-nos-vamos-en-montevideo" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="ABR" data-tipo="Stand Up">
+        <div class="evento__fecha"><b>07</b><span>ABR</span></div>
+        <img class="evento__afiche" src="img/shows/berlin-post-768x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>NACHO REDONDO EN BERLÍN</h3>
+          <span class="evento__tipo">Stand Up</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Quatsch Comedy Club · Berlín, Alemania</p>
+        </div>
+        <a class="boton" href="https://www.goliiive.com/berlin-terapia-de-grupo-nacho-redondo" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="ABR" data-tipo="Música">
+        <div class="evento__fecha"><b>08</b><span>ABR</span></div>
+        <img class="evento__afiche" src="img/shows/lasso-la-paz-08-04-2027-blanco-personalizado-1080x1350-819x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>Lasso en La Paz</h3>
+          <span class="evento__tipo">Música</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Salón Arena La Paz | Campo Ferial Chuquiago Marka · La Paz, Bolivia</p>
+        </div>
+        <a class="boton" href="https://www.passline.com/eventos/lasso-una-mas-y-nos-vamos-en-la-paz" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="ABR" data-tipo="Música">
+        <div class="evento__fecha"><b>10</b><span>ABR</span></div>
+        <img class="evento__afiche" src="img/shows/lasso-santiago-de-chile-10-04-2027-blanco-personalizado-1080x1350-819x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>Lasso en Santiago de Chile</h3>
+          <span class="evento__tipo">Música</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Teatro Teletón · Stgo. de Chile, Chile</p>
+        </div>
+        <a class="boton" href="https://www.passline.com/eventos/lasso-una-mas-y-nos-vamos-en-santiago-de-chile" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="ABR" data-tipo="Stand Up">
+        <div class="evento__fecha"><b>10</b><span>ABR</span></div>
+        <img class="evento__afiche" src="img/shows/milan-post-768x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>NACHO REDONDO EN MILÁN</h3>
+          <span class="evento__tipo">Stand Up</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Zelig · Milán, Italia</p>
+        </div>
+        <a class="boton" href="https://www.goliiive.com/milan-terapia-de-grupo-nacho-redondo" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="ABR" data-tipo="Stand Up">
+        <div class="evento__fecha"><b>12</b><span>ABR</span></div>
+        <img class="evento__afiche" src="img/shows/lisboa-post-768x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>NACHO REDONDO EN LISBOA</h3>
+          <span class="evento__tipo">Stand Up</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Municipal Auditorium of Ruy de Carvalho · Lisboa, Portugal</p>
+        </div>
+        <a class="boton" href="https://ticketes.com/evento/terapia-de-grupo-nacho-redondo-lisboa" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="ABR" data-tipo="Stand Up">
+        <div class="evento__fecha"><b>16</b><span>ABR</span></div>
+        <img class="evento__afiche" src="img/shows/barcelona-post-768x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>NACHO REDONDO EN BARCELONA</h3>
+          <span class="evento__tipo">Stand Up</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Teatre Borràs · Barcelona, España</p>
+        </div>
+        <a class="boton" href="https://www.goliiive.com/barcelona-terapia-de-grupo-nacho-redondo" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="ABR" data-tipo="Stand Up">
+        <div class="evento__fecha"><b>17</b><span>ABR</span></div>
+        <img class="evento__afiche" src="img/shows/valencia-2-post-768x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>NACHO REDONDO EN VALENCIA</h3>
+          <span class="evento__tipo">Stand Up</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Teatro Flumen · Valencia, España</p>
+        </div>
+        <a class="boton" href="https://www.goliiive.com/valencia-terapia-de-grupo-nacho-redondo" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="ABR" data-tipo="Stand Up">
+        <div class="evento__fecha"><b>18</b><span>ABR</span></div>
+        <img class="evento__afiche" src="img/shows/madrid-post-768x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>NACHO REDONDO EN MADRID</h3>
+          <span class="evento__tipo">Stand Up</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Teatro Capitol · MADRID, España</p>
+        </div>
+        <a class="boton" href="https://www.goliiive.com/madrid-terapia-de-grupo-nacho-redondo" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="ABR" data-tipo="Stand Up">
+        <div class="evento__fecha"><b>20</b><span>ABR</span></div>
+        <img class="evento__afiche" src="img/shows/bilbao-2-post-768x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>NACHO REDONDO EN BILBAO</h3>
+          <span class="evento__tipo">Stand Up</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Bilborock · Bilbao, España</p>
+        </div>
+        <a class="boton" href="https://www.goliiive.com/bilbao-terapia-de-grupo-nacho-redondo" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+      <li class="evento" data-mes="ABR" data-tipo="Stand Up">
+        <div class="evento__fecha"><b>22</b><span>ABR</span></div>
+        <img class="evento__afiche" src="img/shows/sevilla-post-768x1024.jpg" alt="" loading="lazy" width="76" height="76">
+        <div>
+          <h3>NACHO REDONDO EN SEVILLA</h3>
+          <span class="evento__tipo">Stand Up</span>
+          <p class="evento__lugar"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>Teatro Triana · Sevilla, España</p>
+        </div>
+        <a class="boton" href="https://www.goliiive.com/sevilla-terapia-de-grupo-nacho-redondo" target="_blank" rel="noopener">Comprar tickets</a>
+      </li>
+    </ul>
+    <p class="vacio" id="vacio" hidden>No hay shows con ese filtro.</p>
+    <div class="mas"><button class="boton" id="mas-shows">Ver todos los shows</button></div>
+  </div>
+</section>
+
+<section class="somos" id="somos">
+  <div class="contenedor">
+    <div class="somos__intro">
+      <span class="etiqueta">Somos 202 Producciones</span>
+      <h2>Impulsamos talentos hispanos por el mundo</h2>
+      <p>Productora internacional con base en Chile, especializada en producir, promover e impulsar eventos y espectáculos. Creamos experiencias que conectan emociones y trascienden fronteras, en formato presencial y digital.</p>
+    </div>
+    <ul class="pilares">
+      <li><h3>Diseño y producción</h3><p>Stand Up, música, festivales y conferencias. Nos ocupamos de la puesta en escena, la logística y la promoción de cada fecha.</p></li>
+      <li><h3>El poder de nuestra trayectoria</h3><p>Con más de 1.000 eventos producidos somos socio estratégico de artistas y marcas exigentes. Impulsamos carreras, protegemos la visión del talento y cuidamos el estándar internacional en cada show.</p></li>
+      <li><h3>Una comunidad sin fronteras</h3><p>Lo que comenzó como un sueño local hoy es una red de entretenimiento que conecta a audiencias masivas en América Latina y Europa.</p></li>
+    </ul>
+  </div>
+</section>
+<div class="tira" aria-hidden="true">
+  <img src="img/fotos/backstage.jpg" alt="" loading="lazy" width="700" height="467">
+  <img src="img/fotos/ensayo.jpg" alt="" loading="lazy" width="700" height="467">
+  <img src="img/fotos/consola.jpg" alt="" loading="lazy" width="700" height="467">
+  <img src="img/fotos/teatro.jpg" alt="" loading="lazy" width="700" height="467">
+</div>
+
+<section class="talentos" id="talentos">
+  <div class="contenedor">
+    <div class="cabeza">
+      <div>
+        <span class="etiqueta">Talentos</span>
+        <h2>Artistas que confían en <span class="rojo">202</span></h2>
+      </div>
+    </div>
+    <ul class="rejilla" id="rejilla">
+      <li class="talento">
+        <img src="img/talentos/lasso.jpg" alt="LASSO" loading="lazy" width="520" height="693">
+        <div><h3>LASSO</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento">
+        <img src="img/talentos/george-harris.jpg" alt="George Harris" loading="lazy" width="520" height="693">
+        <div><h3>George Harris</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento">
+        <img src="img/talentos/ocean-alley.jpg" alt="Ocean Alley" loading="lazy" width="520" height="693">
+        <div><h3>Ocean Alley</h3><span>Australia</span></div>
+      </li>
+      <li class="talento">
+        <img src="img/talentos/rawayana.jpg" alt="Rawayana" loading="lazy" width="520" height="693">
+        <div><h3>Rawayana</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento">
+        <img src="img/talentos/roc-marciano.jpg" alt="Roc Marciano" loading="lazy" width="520" height="693">
+        <div><h3>Roc Marciano</h3><span>Estados Unidos</span></div>
+      </li>
+      <li class="talento">
+        <img src="img/talentos/alok.jpg" alt="ALOK" loading="lazy" width="520" height="693">
+        <div><h3>ALOK</h3><span>Estados Unidos</span></div>
+      </li>
+      <li class="talento">
+        <img src="img/talentos/nacho-redondo.jpg" alt="Nacho Redondo" loading="lazy" width="520" height="693">
+        <div><h3>Nacho Redondo</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento">
+        <img src="img/talentos/aterciopelados.jpg" alt="Aterciopelados" loading="lazy" width="520" height="693">
+        <div><h3>Aterciopelados</h3><span>Colombia</span></div>
+      </li>
+      <li class="talento">
+        <img src="img/talentos/me-la-hiciste.jpg" alt="Me La Hiciste" loading="lazy" width="520" height="693">
+        <div><h3>Me La Hiciste</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento">
+        <img src="img/talentos/akapellah.jpg" alt="Akapellah" loading="lazy" width="520" height="693">
+        <div><h3>Akapellah</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento">
+        <img src="img/talentos/jose-rafael-guzman.jpg" alt="Jóse Rafael Guzmán" loading="lazy" width="520" height="693">
+        <div><h3>Jóse Rafael Guzmán</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento">
+        <img src="img/talentos/los-mesoneros.jpg" alt="Los Mesoneros" loading="lazy" width="520" height="693">
+        <div><h3>Los Mesoneros</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/clara-ulrich.jpg" alt="Clara Ulrich" loading="lazy" width="520" height="693">
+        <div><h3>Clara Ulrich</h3><span>Argentina</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/daniel-enrique.jpg" alt="Daniel Enrique" loading="lazy" width="520" height="693">
+        <div><h3>Daniel Enrique</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/lil-supa.jpg" alt="Lil Supa&#x27;" loading="lazy" width="520" height="693">
+        <div><h3>Lil Supa&#x27;</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/escuela-de-nada.jpg" alt="Escuela de Nada" loading="lazy" width="520" height="693">
+        <div><h3>Escuela de Nada</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/apache.jpg" alt="Apache" loading="lazy" width="520" height="693">
+        <div><h3>Apache</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/lagos.jpg" alt="Lagos" loading="lazy" width="520" height="693">
+        <div><h3>Lagos</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/jack-russell.jpg" alt="Jack Russell" loading="lazy" width="520" height="693">
+        <div><h3>Jack Russell</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/viniloversus.jpg" alt="Viniloversus" loading="lazy" width="520" height="693">
+        <div><h3>Viniloversus</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/candy66.jpg" alt="Candy66" loading="lazy" width="520" height="693">
+        <div><h3>Candy66</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/voz-veis.jpg" alt="Voz Veis" loading="lazy" width="520" height="693">
+        <div><h3>Voz Veis</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/robleis.jpg" alt="Robleis" loading="lazy" width="520" height="693">
+        <div><h3>Robleis</h3><span>Argentina</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/chris-andrade.jpg" alt="Chris Andrade" loading="lazy" width="520" height="693">
+        <div><h3>Chris Andrade</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/zapato3.jpg" alt="Zapato3" loading="lazy" width="520" height="693">
+        <div><h3>Zapato3</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/jean-mary.jpg" alt="Jean Mary" loading="lazy" width="520" height="693">
+        <div><h3>Jean Mary</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/nadia-maria.jpg" alt="Nadia María" loading="lazy" width="520" height="693">
+        <div><h3>Nadia María</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/comida-para-llevar.jpg" alt="Comida para Llevar" loading="lazy" width="520" height="693">
+        <div><h3>Comida para Llevar</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/daniel-pistola.jpg" alt="Daniel Pistola" loading="lazy" width="520" height="693">
+        <div><h3>Daniel Pistola</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/chuchu-bermudas.jpg" alt="Chuchú Bermudas" loading="lazy" width="520" height="693">
+        <div><h3>Chuchú Bermudas</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/gabo-ruiz.jpg" alt="Gabo Ruiz" loading="lazy" width="520" height="693">
+        <div><h3>Gabo Ruiz</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/alex-goncalves.jpg" alt="Alex Goncalves" loading="lazy" width="520" height="693">
+        <div><h3>Alex Goncalves</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/domingo-mondongo.jpg" alt="Domingo Mondongo" loading="lazy" width="520" height="693">
+        <div><h3>Domingo Mondongo</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/reke.jpg" alt="Reke" loading="lazy" width="520" height="693">
+        <div><h3>Reke</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/vero-gomez.jpg" alt="Vero Gómez" loading="lazy" width="520" height="693">
+        <div><h3>Vero Gómez</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/ni-me-ladilles.jpg" alt="Ni Me Ladilles" loading="lazy" width="520" height="693">
+        <div><h3>Ni Me Ladilles</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/ana-maria-simon.jpg" alt="Ana María Simón" loading="lazy" width="520" height="693">
+        <div><h3>Ana María Simón</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/el-cuartico.jpg" alt="El Cuartico" loading="lazy" width="520" height="693">
+        <div><h3>El Cuartico</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/mcklopedia.jpg" alt="McKlopedia" loading="lazy" width="520" height="693">
+        <div><h3>McKlopedia</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/ale-otero.jpg" alt="Ale Otero" loading="lazy" width="520" height="693">
+        <div><h3>Ale Otero</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/danny-ocean.jpg" alt="Danny Ocean" loading="lazy" width="520" height="693">
+        <div><h3>Danny Ocean</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/jasy-neisser.jpg" alt="Jasy &amp; Neisser" loading="lazy" width="520" height="693">
+        <div><h3>Jasy &amp; Neisser</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/judy-buendia.jpg" alt="Judy Buendía" loading="lazy" width="520" height="693">
+        <div><h3>Judy Buendía</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/led-varela.jpg" alt="Led Varela" loading="lazy" width="520" height="693">
+        <div><h3>Led Varela</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/manuel-angel-redondo.jpg" alt="Manuel Angel Redondo" loading="lazy" width="520" height="693">
+        <div><h3>Manuel Angel Redondo</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/manuel-y-samuel.jpg" alt="Manuel y Samuel" loading="lazy" width="520" height="693">
+        <div><h3>Manuel y Samuel</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/nanutria.jpg" alt="Nanutria" loading="lazy" width="520" height="693">
+        <div><h3>Nanutria</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/orestes-gomez.jpg" alt="Orestes Gómez" loading="lazy" width="520" height="693">
+        <div><h3>Orestes Gómez</h3><span>Venezuela</span></div>
+      </li>
+      <li class="talento" hidden>
+        <img src="img/talentos/san-luis.jpg" alt="San Luis" loading="lazy" width="520" height="693">
+        <div><h3>San Luis</h3><span>Venezuela</span></div>
+      </li>
+    </ul>
+    <div class="mas"><button class="boton" id="mas-talentos">Ver los 49 talentos</button></div>
+  </div>
+</section>
+
+<section class="audiovisual" id="audiovisual">
+  <div class="contenedor">
+    <div class="cabeza">
+      <div>
+        <span class="etiqueta">Zona audiovisual</span>
+        <h2>Revive nuestros últimos shows</h2>
+      </div>
+      <a class="boton" href="https://www.youtube.com/@202producciones/videos" target="_blank" rel="noopener">Ver más videos</a>
+    </div>
+    <ul class="videos">
+      <li>
+        <div class="video__marco" style="background-image:url('https://img.youtube.com/vi/4m6LpLHwUpQ/hqdefault.jpg')">
+          <button data-id="4m6LpLHwUpQ" aria-label="Reproducir video de Zapato3"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span></button>
+        </div>
+        <span class="etiqueta">Música</span>
+        <h3>Zapato3</h3>
+        <p>Santiago de Chile · 9 de mayo de 2026</p>
+      </li>
+      <li>
+        <div class="video__marco" style="background-image:url('https://img.youtube.com/vi/bEiya8ra_rc/hqdefault.jpg')">
+          <button data-id="bEiya8ra_rc" aria-label="Reproducir video de Apa y Reke"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span></button>
+        </div>
+        <span class="etiqueta">Música</span>
+        <h3>Apa y Reke</h3>
+        <p>Santiago de Chile · 7 de marzo de 2026</p>
+      </li>
+      <li>
+        <div class="video__marco" style="background-image:url('https://img.youtube.com/vi/DOp3GjtNiok/hqdefault.jpg')">
+          <button data-id="DOp3GjtNiok" aria-label="Reproducir video de Jóse Rafael Guzmán"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></span></button>
+        </div>
+        <span class="etiqueta">Stand Up</span>
+        <h3>Jóse Rafael Guzmán</h3>
+        <p>Cositas Bonitas Tour · Buenos Aires</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="alcance" id="alcance">
+  <div class="contenedor">
+    <img src="img/fotos/mapa.jpg" alt="Mapa con las ciudades donde 202 produce shows" loading="lazy" width="768" height="460">
+    <div>
+      <span class="etiqueta">Alcance</span>
+      <h2>Llegamos siempre más lejos</h2>
+      <p class="ciudades">Producimos en CDMX, San José de Costa Rica, Panamá, Lima, Santiago de Chile, Montevideo, Buenos Aires, Quito, Guayaquil, Bogotá y en las principales ciudades de Europa.</p>
+      <ul class="regiones">
+        <li><b>Sudamérica</b><span>Argentina · Bolivia · Chile · Colombia · Ecuador · Paraguay · Perú · Uruguay</span></li>
+        <li><b>Centroamérica</b><span>Costa Rica · Panamá · República Dominicana</span></li>
+        <li><b>Norteamérica</b><span>México · Estados Unidos</span></li>
+        <li><b>Europa</b><span>Alemania · España · Francia · Portugal · Países Bajos · Inglaterra · Italia · Irlanda</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="contacto" id="contacto">
+  <div class="contenedor">
+    <div class="contacto__texto">
+      <span class="etiqueta">Contacto</span>
+      <h2 style="margin:12px 0 20px">Hablemos</h2>
+      <p><b>Agenda una reunión con nosotros.</b> Tu próximo evento comienza aquí: giras, fechas puntuales, booking y management de artistas.</p>
+      <hr>
+      <ul>
+        <li>Robert Abboud</li>
+        <li>Mary Rodriguez</li>
+        <li><a href="https://wa.me/56984039961" target="_blank" rel="noopener">WhatsApp +56 9 8403 9961</a></li>
+        <li><a href="https://www.instagram.com/202producciones/" target="_blank" rel="noopener">@202producciones</a></li>
+      </ul>
+    </div>
+    <form id="formulario" novalidate>
+      <label>Nombre<input name="nombre" autocomplete="name" required></label>
+      <label>Correo<input name="correo" type="email" autocomplete="email" required></label>
+      <label>Motivo
+        <select name="motivo">
+          <option>Producir un show</option>
+          <option>Booking de un artista</option>
+          <option>Prensa y alianzas</option>
+          <option>Otro</option>
+        </select>
+      </label>
+      <label>País<input name="pais" autocomplete="country-name"></label>
+      <label class="campo-ancho">Mensaje<textarea name="mensaje" required></textarea></label>
+      <button class="boton" type="submit">Enviar</button>
+      <p class="nota" id="nota">Se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <img class="pie__logo" src="img/202-logo-horizontal.png" alt="202 Producciones" width="280" height="107" loading="lazy">
+    <div class="pie__fila">
+      <ul class="redes">
+        <li><a href="https://www.youtube.com/@202producciones" target="_blank" rel="noopener" aria-label="YouTube"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.75 15.02V8.98L15.5 12l-5.75 3.02Z"/></svg></a></li>
+        <li><a href="https://www.instagram.com/202producciones/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></li>
+        <li><a href="https://wa.me/56984039961" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg></a></li>
+      </ul>
+      <div class="pie__lema">
+        <strong>Impulsamos talentos hispanos por el mundo</strong>
+        <p>© 2026 202 Producciones · Propuesta de rediseño · Sitio actual: <a href="https://202pro.com/" target="_blank" rel="noopener">202pro.com</a></p>
+      </div>
+    </div>
+    <ul class="pie__menu">
+      <li><a href="#shows">Shows</a></li><li><a href="#talentos">Talentos</a></li><li><a href="#somos">Nosotros</a></li><li><a href="#audiovisual">Audiovisual</a></li><li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var cab=document.getElementById('cabecera'),ham=document.getElementById('hamburguesa');
+  function alScroll(){cab.classList.toggle('solida',window.scrollY>40)}
+  alScroll();window.addEventListener('scroll',alScroll,{passive:true});
+  ham.addEventListener('click',function(){var a=cab.classList.toggle('abierta');ham.setAttribute('aria-expanded',a)});
+  document.querySelectorAll('.menu a').forEach(function(a){a.addEventListener('click',function(){cab.classList.remove('abierta');ham.setAttribute('aria-expanded','false')})});
+
+  /* Puntos laterales */
+  var puntos=[].slice.call(document.querySelectorAll('.puntos a'));
+  if('IntersectionObserver' in window){
+    var obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){puntos.forEach(function(p){p.classList.toggle('activo',p.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+    puntos.forEach(function(p){var s=document.querySelector(p.getAttribute('href'));if(s)obs.observe(s)});
+  }
+
+  /* Shows: filtros y "ver todos" */
+  var LIMITE=8,todos=false,filtroMes='',filtroTipo='';
+  var items=[].slice.call(document.querySelectorAll('.evento'));
+  var masShows=document.getElementById('mas-shows');
+  function pintar(){
+    var vis=items.filter(function(li){return(!filtroMes||li.dataset.mes===filtroMes)&&(!filtroTipo||li.dataset.tipo===filtroTipo)});
+    items.forEach(function(li){li.hidden=true});
+    vis.forEach(function(li,i){li.hidden=!todos&&i>=LIMITE});
+    masShows.parentNode.hidden=todos||vis.length<=LIMITE;
+    document.getElementById('vacio').hidden=vis.length>0;
+  }
+  document.querySelectorAll('.filtro').forEach(function(b){b.addEventListener('click',function(){
+    if(b.hasAttribute('data-mes')){filtroMes=b.dataset.mes;document.querySelectorAll('.filtro[data-mes]').forEach(function(x){x.setAttribute('aria-pressed',x===b)})}
+    else{var act=b.getAttribute('aria-pressed')==='true';filtroTipo=act?'':b.dataset.tipo;document.querySelectorAll('.filtro[data-tipo]').forEach(function(x){x.setAttribute('aria-pressed',!act&&x===b)})}
+    pintar();
+  })});
+  masShows.addEventListener('click',function(){todos=true;pintar()});
+  pintar();
+
+  /* Talentos */
+  var mt=document.getElementById('mas-talentos');
+  mt.addEventListener('click',function(){document.querySelectorAll('.talento[hidden]').forEach(function(t){t.hidden=false});mt.parentNode.hidden=true});
+
+  /* Videos: carga el reproductor solo al hacer clic */
+  document.querySelectorAll('.video__marco button').forEach(function(b){b.addEventListener('click',function(){
+    var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label');
+    b.parentNode.appendChild(f);b.remove();
+  })});
+
+  /* Formulario: abre el correo con el mensaje armado */
+  document.getElementById('formulario').addEventListener('submit',function(e){
+    e.preventDefault();var f=e.target;
+    if(!f.nombre.value.trim()||!f.correo.value.trim()||!f.mensaje.value.trim()){document.getElementById('nota').textContent='Completa nombre, correo y mensaje.';return}
+    var cuerpo='Nombre: '+f.nombre.value+'\nCorreo: '+f.correo.value+'\nPaís: '+f.pais.value+'\n\n'+f.mensaje.value;
+    window.open('https://wa.me/56984039961?text='+encodeURIComponent('Hola 202 Producciones. '+f.motivo.value+'.\n'+cuerpo),'_blank','noopener');
+  });
+})();
+</script>
+</body>
+</html>
